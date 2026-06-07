@@ -8,13 +8,12 @@ export const metadata: Metadata = {
 
 
 export default async function LocaleLayout({
-  children,
-  params,
+  children
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>;
+  
 }) {
-  const { locale } = await params;
+  
 
   return (
     <html lang='fa' dir='rtl'>
